@@ -16,7 +16,7 @@ The data here is real: storm events recorded by the US National Weather Service.
 
 ## Results
 
-| | |
+| Measure | Result |
 |---|---|
 | Records stored | 48,534 over 5 peers |
 | Balance between peers | 9,691 to 9,714 records each |
